@@ -6,17 +6,12 @@ I have 3.6+ years of experience building full stack applications, scalable backe
 
 ## Open Source Contributions
 
-### 🦀 rust-lang/cc-rs
+### 🦀 [rust-lang/cc-rs](https://github.com/rust-lang/cc-rs)
 
-[![Repository](https://img.shields.io/badge/rust--lang%2Fcc--rs-000000?style=flat&logo=rust&logoColor=white)](https://github.com/rust-lang/cc-rs)
-[![Merged PR](https://img.shields.io/badge/PR%20%232153-Merged-8957e5?style=flat&logo=github)](https://github.com/rust-lang/cc-rs/pull/2153)
+- [#2153](https://github.com/rust-lang/cc-rs/pull/2153): Added external header directory support for C/C++ compiler tooling.
+- [#2163](https://github.com/rust-lang/cc-rs/pull/2163): Implemented MSVC command-file support for large archives.
 
-- Implemented external header directory support for C/C++ compiler tooling.
-- Added compiler-specific handling for GCC, Clang, CUDA, and MSVC.
-- Added regression tests while maintaining backward compatibility.
-- Resolved [Issue #853](https://github.com/rust-lang/cc-rs/issues/853).
-
-[View merged contribution](https://github.com/rust-lang/cc-rs/pull/2153)
+Both contributions merged upstream and released in [cc v1.14.0](https://github.com/rust-lang/cc-rs/releases/tag/cc-v1.14.0).
 
 ## Technical Skills
 
